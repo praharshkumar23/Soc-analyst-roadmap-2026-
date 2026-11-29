@@ -649,3 +649,36 @@ If this roadmap helped you land a job or build your skills, consider giving it a
 Made for aspiring SOC analysts
 
 </div>
+
+
+## Beginner-Friendly SOC Glossary
+
+| Term | Plain-English meaning |
+|---|---|
+| **SOC Analyst** | A security team member who monitors alerts, investigates activity, documents evidence, and escalates incidents when required. |
+| **SIEM** | A tool that collects and searches logs from different systems to support monitoring and investigations. |
+| **Alert triage** | The initial review of an alert to decide what happened, how urgent it is, and what evidence is needed next. |
+| **IOC** | Indicator of Compromise — a possible clue such as an IP address, domain, URL, or file hash. |
+| **TTP** | Tactics, Techniques, and Procedures — the attacker's goals, methods, and actions. |
+| **MITRE ATT&CK** | A public framework for describing attacker behaviour using common tactic and technique names. |
+| **Threat hunting** | Proactively searching security data for suspicious behaviour rather than waiting only for alerts. |
+| **Playbook / runbook** | A documented sequence of steps analysts can follow during a specific task or incident. |
+| **Escalation** | Passing an incident to a more experienced analyst or response team when the risk, scope, or required action is beyond the current level. |
+| **SLA** | Service Level Agreement — a target time for acknowledging or handling a ticket or alert. |
+| **False positive** | An alert that is not malicious after investigation. |
+| **Use case** | A defined monitoring or detection scenario, such as repeated failed logins or suspicious DNS activity. |
+
+### How to use this roadmap
+
+Learn the basic concept first, then practise it with a small lab, inspect the logs yourself, write down what the evidence shows, and only then move to the next topic. Keep a notes file for unfamiliar terms and explain each detection in your own words. The linked beginner basics and project templates are intended to be used alongside the roadmap, not skipped.
+
+
+---
+
+## Maintainer & Learning Notes
+
+Maintained by **Praharsh Kumar** as part of an entry-level cybersecurity and technical learning portfolio. This README is written to help beginners understand the purpose of the project and the terms used in it.
+
+When reusing any dataset, screenshot, sample log, code, or other third-party material, keep the original author's credit and follow the source project's license. Existing source references in this README are retained.
+
+[GitHub](https://github.com/praharshkumar23) · [LinkedIn](https://www.linkedin.com/in/praharshkumar23)
