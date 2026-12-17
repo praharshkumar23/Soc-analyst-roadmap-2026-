@@ -620,3 +620,15 @@ Every expert SOC analyst started exactly where you are now. The difference? They
 **Good luck, future SOC Analyst. 🔒**
 
 > Small steps matter. Keep it steady.
+
+## Next learning step: SOAR, Cloud and AI
+
+The core SOC workflow remains: detect, validate, investigate, contain or escalate, document and learn from the incident.
+
+After practising the core workflow, continue in this order:
+
+- **SOAR:** Learn how playbooks connect SIEM, EDR, threat-intelligence and case-management tools. Start with enrichment and case creation. Add human approval before containment. See [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) and the existing [Project 7](Projects/Project-7-Template.md).
+- **Cloud SOC:** Learn how identity, API, storage and network activity is logged in Azure and AWS. Investigate the identity, action, resource, source and time. See [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md).
+- **AI for SOC:** Use AI to summarise evidence or draft a query, then validate every claim against the original logs. Keep the analyst responsible for the conclusion and response. See [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md).
+
+Follow the [follow-on projects](PROJECT-PORTFOLIO.md) for practical exercises. Cloud and AI tools can incur charges or expose sensitive information, so review the safety guidance before using them.

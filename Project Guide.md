@@ -368,3 +368,15 @@ If you have questions about:
 **Good luck, future SOC Analyst! 🔒🎯**
 
 > Small steps matter. Keep it steady.
+
+## Continue after the core SOC projects
+
+Once you can triage alerts, use the SIEM and explain your evidence, continue into automation and cloud security. Do not skip the manual investigation steps.
+
+1. **Project 7 — SOAR:** follow the existing [Automated Phishing Responder](Projects/Project-7-Template.md). Use the [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) to understand each integration and approval step.
+2. **Project 8 — Threat Intelligence:** follow the existing [Threat Intelligence Platform](Projects/Project-8-Template.md). Use the [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md) to understand where ML/AI can help and how to test the result.
+3. **Cloud monitoring:** work through the [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md), then complete [Project 10](Projects/Project-10-Azure-and-Sentinel-Cloud-Monitoring.md) or [Project 11](Projects/Project-11-AWS-CloudTrail-and-GuardDuty-Investigation.md).
+4. **Identity monitoring:** complete [Project 9](Projects/Project-9-Active-Directory-and-Identity-Monitoring.md).
+5. **AI-assisted triage:** complete [Project 12](Projects/Project-12-AI-Assisted-SOC-Triage.md) only after you can investigate the same alert manually.
+
+For every project, save your own queries, configuration, screenshots with sensitive data removed, findings and limitations. Do not copy example performance metrics into a resume unless you measured them yourself.

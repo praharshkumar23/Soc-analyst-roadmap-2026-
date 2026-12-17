@@ -682,3 +682,39 @@ Maintained by **Praharsh Kumar** as part of an entry-level cybersecurity and tec
 When reusing any dataset, screenshot, sample log, code, or other third-party material, keep the original author's credit and follow the source project's license. Existing source references in this README are retained.
 
 [GitHub](https://github.com/praharshkumar23) · [LinkedIn](https://www.linkedin.com/in/praharshkumar23)
+
+## Continue the roadmap: SOAR, Cloud and AI
+
+The existing beginner, SOC, SIEM and project guides remain the starting point. These additional guides build on them; they do not replace the earlier material.
+
+**Recommended order:**
+
+1. Finish the networking, Windows, Linux and security basics in [Beginner Basics](BEGINNER-BASICS.md).
+2. Practise alert triage and SIEM searches using [SOC Complete Guide](SOC-COMPLETE-GUIDE.md) and [SIEM Tools Lab Guide](SIEM-TOOLS-LAB-GUIDE.md).
+3. Continue with the existing [Project 7 — Automated Phishing Responder](Projects/Project-7-Template.md) and [Project 8 — Threat Intelligence Platform](Projects/Project-8-Template.md).
+4. Study [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) to understand playbooks, integrations, approvals and safe response automation.
+5. Study [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md) to connect Azure and AWS logs to SOC investigations.
+6. Study [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md) to use AI for investigation support with evidence checks and human approval.
+7. Complete the follow-on [Projects 9–12](#follow-on-projects-9-12).
+
+### Follow-on projects 9–12
+
+| Project | Focus | What you practise |
+|---|---|---|
+| [Project 9](Projects/Project-9-Active-Directory-and-Identity-Monitoring.md) | Active Directory and identity monitoring | Authentication, privileged group changes and identity investigation |
+| [Project 10](Projects/Project-10-Azure-and-Sentinel-Cloud-Monitoring.md) | Azure and Microsoft Sentinel | Entra ID, Azure Activity Log, Log Analytics and KQL |
+| [Project 11](Projects/Project-11-AWS-CloudTrail-and-GuardDuty-Investigation.md) | AWS security monitoring | IAM, CloudTrail, GuardDuty findings and resource activity |
+| [Project 12](Projects/Project-12-AI-Assisted-SOC-Triage.md) | AI-assisted SOC triage | Alert summaries, evidence references, validation and human review |
+
+### How SOAR and AI fit into the SOC workflow
+
+- **SIEM** collects and correlates events so analysts can investigate alerts.
+- **EDR** provides endpoint activity such as process, file and network telemetry.
+- **Threat intelligence** adds context to indicators such as IPs, domains and hashes.
+- **SOAR** connects tools and automates repeatable steps in a playbook.
+- **AI** can help summarise evidence, draft queries and prepare case notes. It can be wrong, so the analyst validates the result.
+- **The analyst** remains responsible for the incident decision and disruptive response actions.
+
+Do not automate isolation, account disablement or blocking just to make a demo look impressive. Build enrichment and case creation first, then add an approval step before response actions.
+
+See [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md), [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md), and [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md).

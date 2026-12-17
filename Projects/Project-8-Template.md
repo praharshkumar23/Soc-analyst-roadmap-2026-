@@ -1286,3 +1286,11 @@ Post-deployment, I implemented a feedback loop. When analysts mark an IOC as 'fa
 - Think like a senior security engineer
 
 **Now go build it and dominate your job interviews.** 💪🔒🤖
+
+## Further reading: AI and machine-learning validation
+
+This project already introduces automated threat-intelligence collection and AI/ML-based IOC scoring. Use the companion [AI for SOC Learning Guide](../AI-FOR-SOC-LEARNING-GUIDE.md) to understand evaluation, evidence grounding, model limitations and safe integration into analyst workflows.
+
+Before trusting an IOC score, record the data source, collection time, feature set, training labels, test method and false-positive rate. A model score is one signal for prioritisation; it is not proof that an IOC is malicious.
+
+**Resume note:** the example accuracy, IOC-volume and time-saving figures in this template are illustrative. Report only results you measured and can reproduce in your own lab.

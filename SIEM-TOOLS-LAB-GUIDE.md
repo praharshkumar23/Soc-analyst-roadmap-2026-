@@ -539,3 +539,27 @@ That is it. One lab at a time.
 
 > Small labs done properly beat big labs forgotten quickly.
 > Keep it steady. Keep it real.
+
+## Next step: connect cloud logs and SOAR workflows
+
+The SIEM skills in this guide also apply to cloud security monitoring. The main difference is the data source: instead of only Windows, Linux and network events, you will also investigate identity sign-ins, cloud API activity, resource changes and storage access.
+
+### Cloud log sources to learn
+
+- **Microsoft Azure:** Entra ID sign-in and audit logs, Azure Activity Log, Log Analytics and Microsoft Sentinel.
+- **AWS:** CloudTrail events, IAM activity, GuardDuty findings and VPC Flow Logs.
+- **Important:** not every data source is enabled by default. Confirm which logs are collected, how long they are retained and whether ingestion or security features incur charges.
+
+Start with the [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md), then complete the Azure or AWS follow-on project.
+
+### Where SOAR fits
+
+A SIEM detects and groups activity. A SOAR playbook can take the alert, enrich the indicators, create a case and notify an analyst. Begin with read-only enrichment and case creation. Require human approval before actions such as endpoint isolation, account disablement or firewall blocking.
+
+See the [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) and the existing [Project 7 — Automated Phishing Responder](Projects/Project-7-Template.md).
+
+### Where AI fits
+
+AI can help explain an alert, draft SPL/KQL and prepare a case summary. It does not replace the original event data. Verify every material statement against the logs and test every generated query before using it in a detection.
+
+See the [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md).
