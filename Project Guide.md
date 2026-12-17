@@ -18,7 +18,7 @@ Welcome to your SOC analyst training roadmap. This guide is your starting point.
 
 ## 📋 What You Have
 
-You now have **6 complete project templates** covering the main parts of SOC analyst work.
+You now have **8 original SOC project templates**, with follow-on projects for identity, cloud and AI covering the main parts of SOC analyst work.
 
 | Project | Platform | Focus Area | Difficulty | Time |
 |---------|----------|------------|------------|------|
@@ -118,7 +118,7 @@ soc-project/
 - [ ] Make one place for notes, screenshots, and reports so you do not lose things later.
 
 ### Day 2-3: Start Project 1 Prep (4 hours)
-- [ ] Open `templates/Project-1-Template.md`
+- [ ] Open `Projects/Project-1-Template.md`
 - [ ] Read **all** of "Step-by-Step Execution Plan"
 - [ ] Complete LetsDefend onboarding tutorials
 - [ ] Understand the alert dashboard interface
@@ -335,7 +335,7 @@ Also, write bullets that sound like you actually did the work. Keep numbers real
 
 **Right now, do this:**
 
-1. Open `templates/Project-1-Template.md`
+1. Open `Projects/Project-1-Template.md`
 2. Read the "Project Overview" and "Learning Objectives"
 3. Create LetsDefend account
 4. Block out 10 hours THIS WEEK on your calendar for SOC project work
@@ -368,3 +368,15 @@ If you have questions about:
 **Good luck, future SOC Analyst! 🔒🎯**
 
 > Small steps matter. Keep it steady.
+
+## Continue after the core SOC projects
+
+Once you can triage alerts, use the SIEM and explain your evidence, continue into automation and cloud security. Do not skip the manual investigation steps.
+
+1. **Project 7 — SOAR:** follow the existing [Automated Phishing Responder](Projects/Project-7-Template.md). Use the [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) to understand each integration and approval step.
+2. **Project 8 — Threat Intelligence:** follow the existing [Threat Intelligence Platform](Projects/Project-8-Template.md). Use the [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md) to understand where ML/AI can help and how to test the result.
+3. **Cloud monitoring:** work through the [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md), then complete [Project 10](Projects/Project-10-Azure-and-Sentinel-Cloud-Monitoring.md) or [Project 11](Projects/Project-11-AWS-CloudTrail-and-GuardDuty-Investigation.md).
+4. **Identity monitoring:** complete [Project 9](Projects/Project-9-Active-Directory-and-Identity-Monitoring.md).
+5. **AI-assisted triage:** complete [Project 12](Projects/Project-12-AI-Assisted-SOC-Triage.md) only after you can investigate the same alert manually.
+
+For every project, save your own queries, configuration, screenshots with sensitive data removed, findings and limitations. Do not copy example performance metrics into a resume unless you measured them yourself.

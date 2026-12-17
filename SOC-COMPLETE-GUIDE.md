@@ -43,7 +43,7 @@ This is your one complete guide. It has the roadmap, the basics, the labs, the t
 
 ## 📦 What You Have
 
-You have **6 complete project templates** covering the main parts of SOC analyst work.
+You have **8 original SOC project templates**, with follow-on projects for identity, cloud and AI covering the main parts of SOC analyst work.
 
 | Project | Platform | Focus Area | Difficulty | Time |
 |---------|----------|------------|------------|------|
@@ -195,7 +195,7 @@ soc-project/
 - [ ] Make one place for notes, screenshots, and reports so you do not lose things later.
 
 ### Day 2-3: Start Project 1 Prep (4 hours)
-- [ ] Open `templates/Project-1-Template.md`
+- [ ] Open `Projects/Project-1-Template.md`
 - [ ] Read all of the "Step-by-Step Execution Plan"
 - [ ] Complete LetsDefend onboarding tutorials
 - [ ] Understand the alert dashboard interface
@@ -595,7 +595,7 @@ When you are stuck:
 
 Right now, do this:
 
-1. Open `templates/Project-1-Template.md`.
+1. Open `Projects/Project-1-Template.md`.
 2. Read the "Project Overview" and "Learning Objectives".
 3. Create your LetsDefend account.
 4. Block out 10 hours this week for SOC project work.
@@ -620,3 +620,15 @@ Every expert SOC analyst started exactly where you are now. The difference? They
 **Good luck, future SOC Analyst. 🔒**
 
 > Small steps matter. Keep it steady.
+
+## Next learning step: SOAR, Cloud and AI
+
+The core SOC workflow remains: detect, validate, investigate, contain or escalate, document and learn from the incident.
+
+After practising the core workflow, continue in this order:
+
+- **SOAR:** Learn how playbooks connect SIEM, EDR, threat-intelligence and case-management tools. Start with enrichment and case creation. Add human approval before containment. See [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) and the existing [Project 7](Projects/Project-7-Template.md).
+- **Cloud SOC:** Learn how identity, API, storage and network activity is logged in Azure and AWS. Investigate the identity, action, resource, source and time. See [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md).
+- **AI for SOC:** Use AI to summarise evidence or draft a query, then validate every claim against the original logs. Keep the analyst responsible for the conclusion and response. See [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md).
+
+Follow the [follow-on projects](PROJECT-PORTFOLIO.md) for practical exercises. Cloud and AI tools can incur charges or expose sensitive information, so review the safety guidance before using them.

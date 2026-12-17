@@ -1,7 +1,7 @@
 # 🔒 SOC Analyst Training Roadmap 2026
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![Projects](https://img.shields.io/badge/Projects-10-blue.svg)](./templates/)
+[![Projects](https://img.shields.io/badge/Projects-12-blue.svg)](./Projects/)
 [![Content](https://img.shields.io/badge/Content-147K%20words-green.svg)]()
 [![Status](https://img.shields.io/badge/Status-Active-success.svg)]()
 [![SOC](https://img.shields.io/badge/Focus-SOC%20Analyst-red.svg)]()
@@ -29,6 +29,7 @@
 - [Quick Start](#quick-start)
 - [Learning Paths](#learning-paths)
 - [Project Portfolio](#project-portfolio)
+- [Continue the roadmap: SOAR, Cloud and AI](#continue-the-roadmap-soar-cloud-and-ai)
   - [Foundation Projects (1-6)](#foundation-projects-1-6)
   - [Automation Projects (7-8)](#automation-projects-7-8)
   - [Future-State Projects (9-10)](#future-state-projects-9-10)
@@ -282,7 +283,7 @@ Each template includes:
 3. **Start Project 1**
    ```bash
    # Open and follow step-by-step
-   cat templates/Project-1-Template.md
+   cat Projects/Project-1-Template.md
    ```
 
 **This Week:** Triage your first 20 security alerts 🎯
@@ -351,12 +352,12 @@ Build manual investigation skills before automating. Every automation skill in t
 
 | # | Project | Platform | Duration | Difficulty | Skills |
 |---|---------|----------|----------|------------|--------|
-| **1** | [Live SOC Monitoring](Project-1) | LetsDefend | 2–3 weeks | Beginner | Alert triage, log analysis, SOC workflow |
-| **2** | [Phishing Email Analysis](Project-2) | CyberDefenders | 1–2 weeks | Beginner–Int | Email forensics, header analysis, IOC extraction |
-| **3** | [Incident Response (SIEM)](Project-3) | TryHackMe | 2–3 weeks | Intermediate | Splunk/Elastic queries, MITRE ATT&CK mapping |
-| **4** | [Ransomware Forensics](Project-4) | CyberDefenders | 2 weeks | Int–Advanced | Memory analysis, PCAP investigation, Volatility |
-| **5** | [Threat Hunting](Project-5) | TryHackMe | 2–3 weeks | Int–Advanced | Hypothesis-driven hunting, IOC correlation |
-| **6** | [Detection Engineering](Project-6d) | Home Lab | 2–3 weeks | Advanced | Sigma rule writing, GitHub publication |
+| **1** | [Live SOC Monitoring](Projects/Project-1-Template.md) | LetsDefend | 2–3 weeks | Beginner | Alert triage, log analysis, SOC workflow |
+| **2** | [Phishing Email Analysis](Projects/Project-2-Template.md) | CyberDefenders | 1–2 weeks | Beginner–Int | Email forensics, header analysis, IOC extraction |
+| **3** | [Incident Response (SIEM)](Projects/Project-3-Template.md) | TryHackMe | 2–3 weeks | Intermediate | Splunk/Elastic queries, MITRE ATT&CK mapping |
+| **4** | [Ransomware Forensics](Projects/Project-4-Template.md) | CyberDefenders | 2 weeks | Int–Advanced | Memory analysis, PCAP investigation, Volatility |
+| **5** | [Threat Hunting](Projects/Project-5-Template.md) | TryHackMe | 2–3 weeks | Int–Advanced | Hypothesis-driven hunting, IOC correlation |
+| **6** | [Detection Engineering](Projects/Project-6-Template.md) | Home Lab | 2–3 weeks | Advanced | Sigma rule writing, GitHub publication |
 
 **What each project builds:**
 - **Project 1** teaches you how a real SOC queue works — you review alerts, check context, decide if it is a real threat or a false positive, and document your findings. This is the daily reality of an L1 analyst.
@@ -374,8 +375,8 @@ Build manual investigation skills before automating. Every automation skill in t
 
 | # | Project | Platform | Duration | Difficulty | Skills |
 |---|---------|----------|----------|------------|--------|
-| **7** | [Automated Phishing Responder](Project-7) ⭐ | Wazuh + Shuffle + TheHive | 2–3 weeks | Advanced | SOAR orchestration, playbook automation, API integration |
-| **8** | [Automated Threat Intelligence Platform](Project-8) 🚀 | MISP + OpenCTI + Cortex + ML | 3–4 weeks | Enterprise | ML-based IOC filtering, STIX/TAXII, automated detections |
+| **7** | [Automated Phishing Responder](Projects/Project-7-Template.md) ⭐ | Wazuh + Shuffle + TheHive | 2–3 weeks | Advanced | SOAR orchestration, playbook automation, API integration |
+| **8** | [Automated Threat Intelligence Platform](Projects/Project-8-Template.md) 🚀 | MISP + OpenCTI + Cortex + ML | 3–4 weeks | Enterprise | ML-based IOC filtering, STIX/TAXII, automated detections |
 
 **Project 7 — Automated Phishing Responder:**
 You build an end-to-end automated response workflow. When a phishing alert triggers, the system automatically extracts IOCs, checks them against threat feeds, creates a case in TheHive, sends notifications, and blocks the threat — all without manual analyst intervention. This is real SOAR work.
@@ -682,3 +683,39 @@ Maintained by **Praharsh Kumar** as part of an entry-level cybersecurity and tec
 When reusing any dataset, screenshot, sample log, code, or other third-party material, keep the original author's credit and follow the source project's license. Existing source references in this README are retained.
 
 [GitHub](https://github.com/praharshkumar23) · [LinkedIn](https://www.linkedin.com/in/praharshkumar23)
+
+## Continue the roadmap: SOAR, Cloud and AI
+
+The existing beginner, SOC, SIEM and project guides remain the starting point. These additional guides build on them; they do not replace the earlier material.
+
+**Recommended order:**
+
+1. Finish the networking, Windows, Linux and security basics in [Beginner Basics](BEGINNER-BASICS.md).
+2. Practise alert triage and SIEM searches using [SOC Complete Guide](SOC-COMPLETE-GUIDE.md) and [SIEM Tools Lab Guide](SIEM-TOOLS-LAB-GUIDE.md).
+3. Continue with the existing [Project 7 — Automated Phishing Responder](Projects/Project-7-Template.md) and [Project 8 — Threat Intelligence Platform](Projects/Project-8-Template.md).
+4. Study [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md) to understand playbooks, integrations, approvals and safe response automation.
+5. Study [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md) to connect Azure and AWS logs to SOC investigations.
+6. Study [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md) to use AI for investigation support with evidence checks and human approval.
+7. Complete the follow-on [Projects 9–12](#follow-on-projects-9-12).
+
+### Follow-on projects 9–12
+
+| Project | Focus | What you practise |
+|---|---|---|
+| [Project 9](Projects/Project-9-Active-Directory-and-Identity-Monitoring.md) | Active Directory and identity monitoring | Authentication, privileged group changes and identity investigation |
+| [Project 10](Projects/Project-10-Azure-and-Sentinel-Cloud-Monitoring.md) | Azure and Microsoft Sentinel | Entra ID, Azure Activity Log, Log Analytics and KQL |
+| [Project 11](Projects/Project-11-AWS-CloudTrail-and-GuardDuty-Investigation.md) | AWS security monitoring | IAM, CloudTrail, GuardDuty findings and resource activity |
+| [Project 12](Projects/Project-12-AI-Assisted-SOC-Triage.md) | AI-assisted SOC triage | Alert summaries, evidence references, validation and human review |
+
+### How SOAR and AI fit into the SOC workflow
+
+- **SIEM** collects and correlates events so analysts can investigate alerts.
+- **EDR** provides endpoint activity such as process, file and network telemetry.
+- **Threat intelligence** adds context to indicators such as IPs, domains and hashes.
+- **SOAR** connects tools and automates repeatable steps in a playbook.
+- **AI** can help summarise evidence, draft queries and prepare case notes. It can be wrong, so the analyst validates the result.
+- **The analyst** remains responsible for the incident decision and disruptive response actions.
+
+Do not automate isolation, account disablement or blocking just to make a demo look impressive. Build enrichment and case creation first, then add an approval step before response actions.
+
+See [SOAR Learning Guide](SOAR-LEARNING-GUIDE.md), [Cloud SOC Learning Guide](CLOUD-SOC-LEARNING-GUIDE.md), and [AI for SOC Learning Guide](AI-FOR-SOC-LEARNING-GUIDE.md).

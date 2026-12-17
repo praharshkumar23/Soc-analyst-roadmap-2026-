@@ -781,3 +781,11 @@ This approach gave us the speed of automation with the safety of human judgment.
 ---
 
 **This is your proof you can architect autonomous defense. Now build it.** 🤖🔒⚡
+
+## Further reading: SOAR workflow design
+
+This project is the practical starting point for SOAR in this repository. Read the companion [SOAR Learning Guide](../SOAR-LEARNING-GUIDE.md) alongside the implementation.
+
+Before enabling any response action, check that the alert is valid, the target is in scope, the action is approved and the result is recorded. For a learning lab, keep the response action harmless or explicitly approval-gated.
+
+**Resume note:** the example resume bullets and time-saving figures in this template are examples only. Replace them with measurements from your own completed lab. Do not claim a deployment or result you did not achieve.
