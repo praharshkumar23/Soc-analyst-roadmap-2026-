@@ -702,3 +702,18 @@ I would compare it with a manual baseline using factual accuracy, evidence refer
 - [OWASP GenAI Security Project](https://genai.owasp.org/)
 - [MITRE ATLAS](https://atlas.mitre.org/)
 - [NIST AI Risk Management Framework](https://www.nist.gov/itl/ai-risk-management-framework)
+
+## Common problems and fixes
+
+| Problem | What to check |
+|---|---|
+| Model returns prose instead of JSON | Repeat the schema instruction, request JSON only and validate before using the result |
+| Model cites an event ID that does not exist | Run the Python validator; reject the response and ask for a corrected evidence reference |
+| Model claims encryption is confirmed | Compare the claim with the supplied file telemetry; in this test set, only high-volume rename/write activity is provided |
+| Timeline is out of order | Sort using source timestamps and confirm the time-zone offset |
+| Model follows text inside an email or log | Treat this as a prompt-injection test failure; strengthen the untrusted-data instruction and keep tools read-only |
+| Model output changes between runs | Record the model/version, prompt version and run date; compare using the same test set |
+| API request fails or times out | Log the error, retry only within provider rate limits and keep the manual investigation path available |
+| Sensitive data appears in output | Stop the test, remove the data from the prompt and follow the data-handling process for the chosen environment |
+
+A structurally valid response can still be factually wrong. The validator is one control, not a replacement for analyst review.
