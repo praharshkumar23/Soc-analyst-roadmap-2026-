@@ -43,7 +43,7 @@ This is your one complete guide. It has the roadmap, the basics, the labs, the t
 
 ## 📦 What You Have
 
-You have **6 complete project templates** covering the main parts of SOC analyst work.
+You have **8 original SOC project templates**, with follow-on projects for identity, cloud and AI covering the main parts of SOC analyst work.
 
 | Project | Platform | Focus Area | Difficulty | Time |
 |---------|----------|------------|------------|------|
@@ -195,7 +195,7 @@ soc-project/
 - [ ] Make one place for notes, screenshots, and reports so you do not lose things later.
 
 ### Day 2-3: Start Project 1 Prep (4 hours)
-- [ ] Open `templates/Project-1-Template.md`
+- [ ] Open `Projects/Project-1-Template.md`
 - [ ] Read all of the "Step-by-Step Execution Plan"
 - [ ] Complete LetsDefend onboarding tutorials
 - [ ] Understand the alert dashboard interface
@@ -595,7 +595,7 @@ When you are stuck:
 
 Right now, do this:
 
-1. Open `templates/Project-1-Template.md`.
+1. Open `Projects/Project-1-Template.md`.
 2. Read the "Project Overview" and "Learning Objectives".
 3. Create your LetsDefend account.
 4. Block out 10 hours this week for SOC project work.
